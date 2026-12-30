@@ -179,4 +179,46 @@ footer {
         margin: 18px 12px;
         padding: 25px 20px;
     }
+
+/* SOCIAL MEDIA IN CONTACT SECTION */
+.social-media {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #e2e6ed;
+    text-align: center;
+}
+
+.social-media h3 {
+    color: #101d33;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.social-media p {
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-links a {
+    display: inline-block;
+    background: #101d33;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    background: #d8b46a;
+    color: #101d33;
+    transform: translateY(-3px);
+}
 }
