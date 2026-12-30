@@ -70,15 +70,23 @@ nav a:hover {
 ========================================= */
 
 #home {
-    position: relative;
-    text-align: left;
-    max-width: 1000px;
-    min-height: 330px;
-    margin: 60px auto;
-    padding: 60px 260px 60px 40px;
-    background: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    position: relative !important;
+}
+
+#home .profile-photo {
+    position: absolute !important;
+    top: 30px !important;
+    right: 30px !important;
+    left: auto !important;
+
+    width: 180px;
+    height: 180px;
+
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #d8b46a;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+    margin: 0;
 }
 
 .home-content h2,
