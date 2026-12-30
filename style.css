@@ -441,4 +441,37 @@ footer p {
         padding: 20px 15px;
         font-size: 13px;
     }
+/* =========================================
+   EDUCATIONAL BACKGROUND
+========================================= */
+
+.education-item {
+    background: #f4f6f9;
+    border-left: 5px solid #d8b46a;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.education-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+}
+
+.education-item h3 {
+    color: #101d33;
+    font-size: 21px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.education-item h4 {
+    color: #b18b46;
+    margin-bottom: 10px;
+}
+
+.education-item p {
+    color: #526075;
+    margin-bottom: 8px;
 }
