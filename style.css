@@ -76,7 +76,7 @@ nav a:hover {
     min-height: 330px;
     margin: 60px auto;
     padding: 60px 40px;
-    padding-right: 260px;
+    padding: 60px 260px 60px 40px;
     background: white;
     border-radius: 12px;
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
