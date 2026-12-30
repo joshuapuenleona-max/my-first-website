@@ -81,13 +81,12 @@ nav a:hover {
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
 }
 
-/* PROFILE PHOTO - UPPER RIGHT */
+/* HOMEPAGE PROFILE PHOTO */
 
 #home .profile-photo {
     position: absolute;
     top: 30px;
     right: 30px;
-    left: auto;
 
     width: 180px;
     height: 180px;
@@ -200,6 +199,41 @@ section a {
     text-align: center;
 }
 
+/* CONTACT PROFILE PHOTO */
+
+.contact-profile {
+    text-align: center;
+    margin: 25px 0 30px;
+}
+
+.contact-photo {
+    display: block;
+    width: 160px;
+    height: 160px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 50%;
+    border: 5px solid #d8b46a;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+
+    margin: 0 auto 15px;
+}
+
+.contact-profile h3 {
+    color: #101d33;
+    margin: 10px 0 5px;
+}
+
+.contact-profile p {
+    color: #526075;
+    margin-bottom: 15px;
+}
+
+/* SOCIAL MEDIA SECTION */
+
 .social-media {
     margin-top: 35px;
     padding-top: 25px;
@@ -234,15 +268,20 @@ section a {
     align-items: center;
     justify-content: center;
     gap: 8px;
+
     width: auto;
     min-width: 130px;
+
     padding: 12px 16px;
     border-radius: 7px;
+
     background: #101d33;
     color: white !important;
+
     text-decoration: none;
     font-size: 14px;
     font-weight: bold;
+
     transition: 0.3s ease;
 }
 
@@ -253,6 +292,28 @@ section a {
 }
 
 .social-button:hover {
+    background: #d8b46a;
+    color: #101d33 !important;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   BACK TO HOME BUTTON
+========================================= */
+
+.about-button {
+    display: inline-block;
+    background: #101d33;
+    color: white !important;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 25px;
+    transition: 0.3s ease;
+}
+
+.about-button:hover {
     background: #d8b46a;
     color: #101d33 !important;
     transform: translateY(-3px);
@@ -270,21 +331,33 @@ footer {
     margin-top: 40px;
 }
 
+footer p {
+    margin-bottom: 0;
+}
+
 /* =========================================
    MOBILE RESPONSIVE DESIGN
 ========================================= */
 
 @media (max-width: 600px) {
 
+    header {
+        padding: 30px 15px;
+    }
+
     header h1 {
         font-size: 27px;
+    }
+
+    header p {
+        font-size: 14px;
     }
 
     nav {
         gap: 12px;
     }
 
-    /* Homepage */
+    /* HOMEPAGE */
 
     #home {
         text-align: center;
@@ -298,36 +371,54 @@ footer {
         font-size: 28px;
     }
 
-    /* Profile picture on mobile */
+    /* HOMEPAGE PROFILE PHOTO */
 
     #home .profile-photo {
         position: static;
         display: block;
+
         width: 150px;
         height: 150px;
+
         margin: 0 auto 25px;
     }
 
-    /* Portfolio buttons */
+    /* PORTFOLIO BUTTONS */
 
     .portfolio-links {
         justify-content: center;
         flex-direction: column;
         align-items: stretch;
+        gap: 12px;
     }
 
     .portfolio-links .about-button {
         width: 100%;
     }
 
-    /* Other pages */
+    /* OTHER CONTENT PAGES */
 
     section:not(#home) {
         margin: 18px 12px;
         padding: 25px 20px;
     }
 
-    /* Social media */
+    section:not(#home) h2 {
+        font-size: 23px;
+    }
+
+    /* CONTACT PROFILE PHOTO */
+
+    .contact-photo {
+        width: 140px;
+        height: 140px;
+    }
+
+    .contact-profile p {
+        font-size: 14px;
+    }
+
+    /* SOCIAL MEDIA */
 
     .social-links {
         gap: 8px;
@@ -337,5 +428,17 @@ footer {
         min-width: 0;
         padding: 10px 12px;
         font-size: 12px;
+    }
+
+    .social-button svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 20px 15px;
+        font-size: 13px;
     }
 }
