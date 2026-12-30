@@ -95,18 +95,6 @@ nav a:hover {
     margin-bottom: 15px;
     color: #526075;
 }
-
-/* =========================================
-   PROFILE PHOTO - UPPER RIGHT
-========================================= */
-
-.profile-photo {
-    width: 170px;
-    height: 170px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 5px solid #d8b46a;
-
 /* =========================================
    HOMEPAGE PORTFOLIO LINKS
 ========================================= */
@@ -321,4 +309,26 @@ footer {
         width: 100%;
         max-width: 260px;
     }
+   .profile-photo {
+    position: absolute;
+    top: 45px;
+    right: 40px;
+
+    width: 180px;
+    height: 180px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 50%;
+    border: 5px solid #d8b46a;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+
+    transition: transform 0.3s ease;
+}
+
+.profile-photo:hover {
+    transform: scale(1.05);
+}
 }
