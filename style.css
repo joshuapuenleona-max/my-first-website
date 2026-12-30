@@ -1,93 +1,38 @@
 
-/* General Website Design */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+html {
+    scroll-behavior: smooth;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f5f7fa;
-    color: #263247;
-    line-height: 1.7;
+header p {
+    margin-bottom: 18px;
 }
 
-/* Header */
-header {
-    background-color: #101d33;
-    color: white;
-    padding: 25px;
-    text-align: center;
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
-header h1 {
-    color: #d8b46a;
-    margin-bottom: 15px;
-}
-
-/* Navigation */
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 12px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #d8b46a;
-}
-
-/* Main Sections */
 section {
-    background-color: white;
-    margin: 25px auto;
-    padding: 35px;
-    max-width: 900px;
-    border-radius: 8px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    scroll-margin-top: 20px;
 }
 
-section h2 {
-    color: #101d33;
-    margin-bottom: 15px;
+section h3 {
+    color: #b18b46;
+    margin-top: 20px;
+    margin-bottom: 8px;
 }
 
-/* Skills */
-ul {
-    padding-left: 25px;
+section p {
+    margin-bottom: 12px;
 }
 
-/* Links */
-a {
-    transition: 0.3s;
+section a {
+    color: #b18b46;
 }
 
-/* Footer */
-footer {
-    background-color: #101d33;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 30px;
-}
-
-/* Mobile Responsive Design */
-@media (max-width: 600px) {
-    header {
-        padding: 20px 10px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
-
-    section {
-        margin: 15px;
-        padding: 20px;
-    }
-    .about-button {
+.about-button {
     display: inline-block;
     background-color: #101d33;
     color: white;
@@ -102,5 +47,3 @@ footer {
     background-color: #d8b46a;
     color: #101d33;
 }
-}
-
