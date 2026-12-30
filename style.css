@@ -276,12 +276,21 @@ footer {
 
     /* Profile picture */
 
-    .profile-photo {
-        position: static;
-        display: block;
-        width: 150px;
-        height: 150px;
-        margin: 0 auto 25px;
+.profile-photo {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+
+    width: 180px;
+    height: 180px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 50%;
+    border: 5px solid #d8b46a;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
     }
 
     /* Portfolio buttons */
