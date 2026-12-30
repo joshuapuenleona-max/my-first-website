@@ -1,5 +1,8 @@
 
-/* GENERAL DESIGN */
+/* =========================================
+   GENERAL DESIGN
+========================================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -17,7 +20,10 @@ body {
     line-height: 1.7;
 }
 
-/* HEADER */
+/* =========================================
+   HEADER
+========================================= */
+
 header {
     background: #101d33;
     color: white;
@@ -36,33 +42,84 @@ header p {
     font-size: 16px;
 }
 
-/* HOME / MAIN LANDING PAGE */
+/* =========================================
+   NAVIGATION
+========================================= */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #d8b46a;
+}
+
+/* =========================================
+   HOMEPAGE
+========================================= */
+
 #home {
-    text-align: center;
+    position: relative;
+    text-align: left;
     max-width: 1000px;
+    min-height: 330px;
     margin: 60px auto;
-    padding: 60px 30px;
+    padding: 60px 40px;
+    padding-right: 260px;
     background: white;
     border-radius: 12px;
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
 }
 
+.home-content h2,
 #home h2 {
     font-size: 36px;
     color: #101d33;
     margin-bottom: 15px;
 }
 
+.home-content p,
 #home p {
     max-width: 700px;
-    margin: 0 auto 15px;
+    margin-bottom: 15px;
     color: #526075;
 }
 
-/* CLICKABLE PORTFOLIO LINKS */
+/* =========================================
+   PROFILE PHOTO - UPPER RIGHT
+========================================= */
+
+.profile-photo {
+    position: absolute;
+    top: 45px;
+    right: 40px;
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid #d8b46a;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================================
+   HOMEPAGE PORTFOLIO LINKS
+========================================= */
+
 .portfolio-links {
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
@@ -88,7 +145,10 @@ header p {
     transform: translateY(-3px);
 }
 
-/* OTHER CONTENT PAGES */
+/* =========================================
+   OTHER CONTENT PAGES
+========================================= */
+
 section {
     background: white;
     max-width: 1000px;
@@ -125,63 +185,16 @@ section a {
     color: #b18b46;
 }
 
-/* PROFILE PHOTO */
-.profile-photo {
-    width: 180px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 5px solid #d8b46a;
-    display: block;
-    margin: 0 auto 25px;
-}
+/* =========================================
+   CONTACT PAGE
+========================================= */
 
-/* CONTACT PAGE */
 #contact {
     text-align: center;
 }
 
-/* FOOTER */
-footer {
-    background: #101d33;
-    color: white;
-    text-align: center;
-    padding: 25px 20px;
-    margin-top: 40px;
-}
+/* SOCIAL MEDIA SECTION */
 
-/* MOBILE RESPONSIVE DESIGN */
-@media (max-width: 600px) {
-
-    header h1 {
-        font-size: 27px;
-    }
-
-    #home {
-        margin: 25px 12px;
-        padding: 40px 20px;
-    }
-
-    #home h2 {
-        font-size: 28px;
-    }
-
-    .portfolio-links {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .portfolio-links .about-button {
-        width: 100%;
-    }
-
-    section {
-        margin: 18px 12px;
-        padding: 25px 20px;
-    }
-
-
-/* SOCIAL MEDIA CONTACT LINKS */
 .social-media {
     margin-top: 35px;
     padding-top: 25px;
@@ -198,6 +211,8 @@ footer {
 .social-media p {
     margin-bottom: 20px;
 }
+
+/* SOCIAL MEDIA BUTTONS */
 
 .social-links {
     display: flex;
@@ -233,84 +248,80 @@ footer {
     color: #101d33 !important;
     transform: translateY(-3px);
 }
-    
-/* HOME SECTION */
-#home {
-    position: relative;
-    text-align: left;
-    max-width: 1000px;
-    margin: 60px auto;
-    padding: 60px 40px;
-    padding-right: 260px;
-    min-height: 330px;
-    background: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: #101d33;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 40px;
 }
 
-.home-content h2 {
-    font-size: 36px;
-    color: #101d33;
-    margin-bottom: 15px;
-}
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
 
-.home-content p {
-    margin-bottom: 15px;
-    color: #526075;
-}
-
-/* PROFILE PHOTO - UPPER RIGHT */
-.profile-photo {
-    position: absolute;
-    top: 45px;
-    right: 40px;
-    width: 170px;
-    height: 170px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 50%;
-    border: 5px solid #d8b46a;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-}
-
-/* PORTFOLIO LINKS */
-.portfolio-links {
-    display: flex;
-    justify-content: flex-start;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 35px;
-}
-
-/* MOBILE RESPONSIVE */
 @media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    /* Homepage */
 
     #home {
         text-align: center;
         margin: 25px 12px;
         padding: 35px 20px;
+        min-height: auto;
     }
 
-    .profile-photo {
-        position: static;
-        display: block;
-        margin: 0 auto 25px;
-        width: 150px;
-        height: 150px;
-    }
-
+    #home h2,
     .home-content h2 {
         font-size: 28px;
     }
 
+    /* Profile picture */
+
+    .profile-photo {
+        position: static;
+        display: block;
+        width: 150px;
+        height: 150px;
+        margin: 0 auto 25px;
+    }
+
+    /* Portfolio buttons */
+
     .portfolio-links {
         justify-content: center;
         flex-direction: column;
+        align-items: stretch;
     }
 
     .portfolio-links .about-button {
         width: 100%;
     }
+
+    /* Other pages */
+
+    section {
+        margin: 18px 12px;
+        padding: 25px 20px;
+    }
+
+    /* Social media */
+
+    .social-button {
+        width: 100%;
+        max-width: 260px;
+    }
 }
-
-
