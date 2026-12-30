@@ -1,21 +1,109 @@
 
+/* GENERAL DESIGN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 html {
     scroll-behavior: smooth;
 }
 
-header p {
-    margin-bottom: 18px;
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #263247;
+    line-height: 1.7;
 }
 
+/* HEADER */
+header {
+    background: #101d33;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    color: #d8b46a;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    margin-bottom: 20px;
+    color: #e2e6ed;
+}
+
+/* NAVIGATION */
 nav {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 25px;
 }
 
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d8b46a;
+}
+
+/* HOME SECTION */
+#home {
+    text-align: center;
+    padding: 65px 30px;
+    background: #ffffff;
+}
+
+#home h2 {
+    font-size: 36px;
+    color: #101d33;
+    margin-bottom: 10px;
+}
+
+#home h3 {
+    color: #b18b46;
+    margin-bottom: 20px;
+}
+
+#home p {
+    max-width: 700px;
+    margin: 0 auto 20px;
+}
+
+/* PROFILE PHOTO */
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #d8b46a;
+    display: block;
+    margin: 0 auto 25px;
+}
+
+/* CONTENT SECTIONS */
 section {
-    scroll-margin-top: 20px;
+    background: white;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+}
+
+section h2 {
+    color: #101d33;
+    font-size: 27px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #d8b46a;
+    padding-bottom: 10px;
 }
 
 section h3 {
@@ -25,25 +113,69 @@ section h3 {
 }
 
 section p {
-    margin-bottom: 12px;
+    margin-bottom: 15px;
+}
+
+section ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+/* BUTTONS AND LINKS */
+.about-button {
+    display: inline-block;
+    background: #101d33;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.about-button:hover {
+    background: #d8b46a;
+    color: #101d33;
 }
 
 section a {
     color: #b18b46;
 }
 
-.about-button {
-    display: inline-block;
-    background-color: #101d33;
-    color: white;
-    padding: 12px 25px;
-    text-decoration: none;
-    border-radius: 5px;
-    margin-top: 20px;
-    font-weight: bold;
+/* CONTACT */
+#contact {
+    text-align: center;
 }
 
-.about-button:hover {
-    background-color: #d8b46a;
-    color: #101d33;
+/* FOOTER */
+footer {
+    background: #101d33;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* MOBILE DESIGN */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    section {
+        margin: 18px 12px;
+        padding: 25px 20px;
+    }
+
+    #home {
+        padding: 45px 20px;
+    }
+
+    #home h2 {
+        font-size: 28px;
+    }
 }
