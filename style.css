@@ -582,5 +582,52 @@ footer p {
         margin: 20px auto 0;
     }
 }
+/* =========================================
+   WORK EXPERIENCE - RIGHT SIDE GIF
+========================================= */
+
+.experience-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+    position: relative;
+}
+
+.experience-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.experience-gif {
+    width: 250px;
+    flex-shrink: 0;
+    margin-left: auto;
+    padding: 12px;
+    background: #f8f9fb;
+    border: 2px solid #d8b46a;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
+}
+
+.experience-gif img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .experience-container {
+        flex-direction: column;
+    }
+
+    .experience-gif {
+        width: 100%;
+        max-width: 250px;
+        margin: 20px auto;
+    }
 
 }
