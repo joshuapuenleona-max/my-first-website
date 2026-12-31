@@ -629,5 +629,53 @@ footer p {
         max-width: 250px;
         margin: 20px auto;
     }
+/* =========================================
+   SKILLS PAGE - RIGHT SIDE GIF
+========================================= */
+
+.skills-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.skills-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.skills-gif {
+    flex: 0 0 250px;
+    margin-left: auto;
+    padding: 12px;
+    background: #f8f9fb;
+    border: 2px solid #d8b46a;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
+}
+
+.skills-gif img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .skills-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skills-gif {
+        flex: none;
+        width: 100%;
+        max-width: 250px;
+        margin: 20px auto;
+    }
+}
 
 }
