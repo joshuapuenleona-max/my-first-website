@@ -502,7 +502,6 @@ nav a:hover {
 /* =========================================
    SOCIAL MEDIA ICONS
 ========================================= */
-
 .social-links {
     display: flex;
     justify-content: center;
@@ -512,8 +511,8 @@ nav a:hover {
 }
 
 .social-links a {
-    width: 10px;
-    height: 10px;
+    width: 42px;
+    height: 42px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -522,6 +521,7 @@ nav a:hover {
     border: 2px solid #d4af37;
     border-radius: 50%;
     transition: 0.3s ease;
+    flex-shrink: 0;
 }
 
 .social-links a:hover {
@@ -531,8 +531,8 @@ nav a:hover {
 }
 
 .social-links svg {
-    width: 17px;
-    height: 17px;
+    width: 19px;
+    height: 19px;
     fill: currentColor;
 }
 
