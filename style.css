@@ -512,8 +512,8 @@ nav a:hover {
 }
 
 .social-links a {
-    width: 38px;
-    height: 38px;
+    width: 10px;
+    height: 10px;
     display: flex;
     justify-content: center;
     align-items: center;
