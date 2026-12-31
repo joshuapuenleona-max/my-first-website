@@ -536,26 +536,51 @@ footer p {
         gap: 15px;
     }
 /* =========================================
-   ABOUT ME GIF DESIGN
+   ABOUT ME PAGE WITH RIGHT-SIDE GIF
 ========================================= */
 
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.about-content {
+    flex: 1;
+    min-width: 0;
+}
+
 .about-gif {
+    flex: 0 0 280px;
     text-align: center;
-    margin: 30px auto;
-    padding: 20px;
+    padding: 12px;
     background: #f8f9fb;
-    border: 1px solid #e2e6ed;
-    border-left: 5px solid #d8b46a;
-    border-radius: 10px;
+    border: 2px solid #d8b46a;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
 }
 
 .about-gif img {
     display: block;
     width: 100%;
-    max-width: 450px;
     height: auto;
-    margin: 0 auto;
     border-radius: 8px;
-    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
 }
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-gif {
+        flex: none;
+        width: 100%;
+        max-width: 300px;
+        margin: 20px auto 0;
+    }
+}
+
 }
