@@ -67,7 +67,7 @@ nav a:hover {
 }
 
 /* =========================================
-   HOMEPAGE DESIGN
+   HOMEPAGE
 ========================================= */
 
 #home {
@@ -83,7 +83,7 @@ nav a:hover {
     box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
 }
 
-/* PROFILE PHOTO FRAME */
+/* HOMEPAGE PROFILE PHOTO */
 
 #home .profile-photo {
     position: absolute;
@@ -92,28 +92,36 @@ nav a:hover {
     width: 190px;
     height: 190px;
     object-fit: cover;
-    object-position: center;
     border-radius: 50%;
     border: 6px solid #d8b46a;
     outline: 5px solid #101d33;
     outline-offset: 5px;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
-    margin: 0;
 }
 
-/* WELCOME HEADING */
+/* WELCOME TEXT */
 
 .home-content h2,
 #home h2 {
     color: #101d33;
     font-size: 38px;
-    font-weight: bold;
     margin-bottom: 12px;
-    border: none;
-    padding: 0;
 }
 
-/* GOLD DECORATIVE LINE */
+.home-content h3 {
+    color: #b18b46;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.home-content p,
+#home p {
+    color: #526075;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+/* GOLD LINE */
 
 .welcome-line {
     width: 90px;
@@ -123,26 +131,8 @@ nav a:hover {
     margin: 12px 0 20px;
 }
 
-/* PROFESSIONAL TITLE */
-
-.home-content h3 {
-    color: #b18b46;
-    font-size: 19px;
-    margin: 0 0 15px;
-}
-
-/* INTRODUCTION TEXT */
-
-.home-content p,
-#home p {
-    max-width: 650px;
-    color: #526075;
-    margin-bottom: 15px;
-    line-height: 1.8;
-}
-
 /* =========================================
-   MAIN PORTFOLIO LINKS
+   HOMEPAGE PORTFOLIO LINKS
 ========================================= */
 
 .portfolio-links {
@@ -175,7 +165,7 @@ nav a:hover {
 }
 
 /* =========================================
-   CAREER AND EDUCATION SECTION
+   CAREER AND EDUCATION LINKS
 ========================================= */
 
 .career-links {
@@ -227,7 +217,6 @@ nav a:hover {
 
 /* =========================================
    GENERAL CONTENT PAGES
-   ABOUT, EXPERIENCE, SKILLS, EDUCATION
 ========================================= */
 
 section:not(#home) {
@@ -270,6 +259,140 @@ section:not(#home) li {
 }
 
 /* =========================================
+   ABOUT ME PAGE
+   TEXT LEFT - GIF/PHOTO RIGHT
+========================================= */
+
+.about-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 35px;
+    width: 100%;
+}
+
+.about-content {
+    flex: 1 1 auto;
+    min-width: 0;
+    text-align: left;
+}
+
+/* ABOUT ME GIF */
+
+.about-gif {
+    flex: 0 0 250px;
+    width: 250px;
+    margin-left: auto;
+    padding: 12px;
+    background: #f8f9fb;
+    border: 3px solid #d8b46a;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.about-gif img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* ABOUT ME PHOTO, IF USED */
+
+.about-photo {
+    flex: 0 0 250px;
+    width: 250px;
+    margin-left: auto;
+    padding: 12px;
+    background: #f8f9fb;
+    border: 3px solid #d8b46a;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* =========================================
+   WORK EXPERIENCE PAGE
+   TEXT LEFT - GIF RIGHT
+========================================= */
+
+.experience-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 35px;
+    width: 100%;
+}
+
+.experience-content {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.experience-gif {
+    flex: 0 0 250px;
+    width: 250px;
+    margin-left: auto;
+    padding: 12px;
+    background: #f8f9fb;
+    border: 3px solid #d8b46a;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.experience-gif img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* =========================================
+   SKILLS PAGE
+   TEXT LEFT - GIF RIGHT
+========================================= */
+
+.skills-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 35px;
+    width: 100%;
+}
+
+.skills-content {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.skills-gif {
+    flex: 0 0 250px;
+    width: 250px;
+    margin-left: auto;
+    padding: 12px;
+    background: #f8f9fb;
+    border: 3px solid #d8b46a;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.skills-gif img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* =========================================
    EDUCATION PAGE
 ========================================= */
 
@@ -300,7 +423,7 @@ section:not(#home) li {
 }
 
 /* =========================================
-   EXPERIENCE PAGE
+   EXPERIENCE CONTENT CARDS
 ========================================= */
 
 .experience-item {
@@ -317,7 +440,7 @@ section:not(#home) li {
 }
 
 /* =========================================
-   SKILLS PAGE
+   SKILLS DESIGN
 ========================================= */
 
 .skills-list {
@@ -444,7 +567,7 @@ footer p {
    MOBILE RESPONSIVE DESIGN
 ========================================= */
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
 
     header {
         padding: 25px 15px;
@@ -476,7 +599,8 @@ footer p {
         margin: 0 auto 30px;
     }
 
-    .home-content h2 {
+    .home-content h2,
+    #home h2 {
         font-size: 29px;
     }
 
@@ -489,8 +613,6 @@ footer p {
     }
 
     .portfolio-links {
-        border-top: 1px solid #e2e6ed;
-        padding-top: 25px;
         flex-direction: column;
     }
 
@@ -514,7 +636,7 @@ footer p {
         justify-content: center;
     }
 
-    /* OTHER PAGES */
+    /* GENERAL CONTENT */
 
     section:not(#home) {
         margin: 25px 12px;
@@ -523,6 +645,49 @@ footer p {
 
     section:not(#home) h2 {
         font-size: 24px;
+    }
+
+    /* ABOUT ME */
+
+    .about-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-gif,
+    .about-photo {
+        flex: none;
+        width: 100%;
+        max-width: 250px;
+        margin: 20px auto 0;
+    }
+
+    /* EXPERIENCE */
+
+    .experience-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .experience-gif {
+        flex: none;
+        width: 100%;
+        max-width: 250px;
+        margin: 20px auto 0;
+    }
+
+    /* SKILLS */
+
+    .skills-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skills-gif {
+        flex: none;
+        width: 100%;
+        max-width: 250px;
+        margin: 20px auto 0;
     }
 
     /* CONTACT */
@@ -535,147 +700,4 @@ footer p {
     .social-links {
         gap: 15px;
     }
-/* =========================================
-   ABOUT ME PAGE WITH RIGHT-SIDE GIF
-========================================= */
-
-.about-container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 35px;
-}
-
-.about-content {
-    flex: 1;
-    min-width: 0;
-}
-
-.about-gif {
-    flex: 0 0 280px;
-    text-align: center;
-    padding: 12px;
-    background: #f8f9fb;
-    border: 2px solid #d8b46a;
-    border-radius: 12px;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
-}
-
-.about-gif img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-width: 600px) {
-    .about-container {
-        flex-direction: column;
-    }
-
-    .about-gif {
-        flex: none;
-        width: 100%;
-        max-width: 300px;
-        margin: 20px auto 0;
-    }
-}
-/* =========================================
-   WORK EXPERIENCE - RIGHT SIDE GIF
-========================================= */
-
-.experience-container {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 30px;
-    position: relative;
-}
-
-.experience-content {
-    flex: 1;
-    min-width: 0;
-}
-
-.experience-gif {
-    width: 250px;
-    flex-shrink: 0;
-    margin-left: auto;
-    padding: 12px;
-    background: #f8f9fb;
-    border: 2px solid #d8b46a;
-    border-radius: 12px;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
-}
-
-.experience-gif img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-width: 600px) {
-    .experience-container {
-        flex-direction: column;
-    }
-
-    .experience-gif {
-        width: 100%;
-        max-width: 250px;
-        margin: 20px auto;
-    }
-/* =========================================
-   SKILLS PAGE - RIGHT SIDE GIF
-========================================= */
-
-.skills-container {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 35px;
-}
-
-.skills-content {
-    flex: 1;
-    min-width: 0;
-}
-
-.skills-gif {
-    flex: 0 0 250px;
-    margin-left: auto;
-    padding: 12px;
-    background: #f8f9fb;
-    border: 2px solid #d8b46a;
-    border-radius: 12px;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
-}
-
-.skills-gif img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-width: 600px) {
-    .skills-container {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .skills-gif {
-        flex: none;
-        width: 100%;
-        max-width: 250px;
-        margin: 20px auto;
-    }
-}
-
 }
