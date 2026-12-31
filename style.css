@@ -938,5 +938,39 @@ footer p {
         width: 21px;
         height: 21px;
     }
+   /* UNIFIED PHOTO DESIGN */
+
+.about-gif img,
+.experience-gif img,
+.skills-gif img,
+.profile-photo,
+.contact-photo {
+    border: 3px solid #d4af37;
+    border-radius: 15px;
+    padding: 6px;
+    background: #ffffff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    object-fit: cover;
+}
+
+/* Animated GIF sizing */
+
+.about-gif img,
+.experience-gif img,
+.skills-gif img {
+    width: 100%;
+    max-width: 250px;
+    display: block;
+    margin: auto;
+}
+
+/* Profile photo sizing */
+
+.profile-photo,
+.contact-photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+}
 
 }
